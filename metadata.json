@@ -1,0 +1,6 @@
+{
+  "name": "Alpha Finance",
+  "description": "แพลตฟอร์มบริหารจัดการพอร์ตการลงทุน ดอกเบี้ยทบต้น แผนการเงิน และวิเคราะห์ระดับพรีเมียมด้วยที่ปรึกษา AI CFP® อัจฉริยะ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
